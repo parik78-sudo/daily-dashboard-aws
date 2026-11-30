@@ -2,7 +2,7 @@
 
 A private web dashboard, refreshed by Claude every morning at 7:15 AM IST, with five panels:
 
-| Panel | What it shows | Where the data comes from | 
+| Panel | What it shows | Where the data comes from | Details
 |---|---|---|
 | **Gmail** | Headline, counts, important mail with tags (due, work, bill, possible phishing), action-item checkboxes, breakdown, what to skip | Your Gmail over IMAP (read-only) → Claude |
 | **My stocks** | Value, invested, total P/L, today's change, and a table of holdings with 30-day lines and portfolio weight | The spreadsheet you upload + Yahoo Finance prices (no Claude) |
