@@ -1,0 +1,40 @@
+{
+  "app": "python3 app.py",
+  "watch": {
+    "include": [
+      "**",
+      "../backend/**",
+      "../frontend/**"
+    ],
+    "exclude": [
+      "cdk.out",
+      "**/__pycache__"
+    ]
+  },
+  "context": {
+    "region": "ap-south-1",
+    "githubRepo": "parik78-sudo/daily-dashboard-aws",
+    "claudeModel": "claude-sonnet-5-5",
+    "scheduleCron": "cron(15 7 * * ? *)",
+    "scheduleTimezone": "Asia/Kolkata",
+    "scheduleLabel": "7:15 AM IST",
+    "refreshCooldownSeconds": 300,
+    "maxPositionPct": 20,
+    "defaultSymbolSuffix": ".NS",
+    "jobProfile": "",
+    "bdaUrls": [
+      "https://bdakarnataka.in/e-auction",
+      "https://biddingpulse.com/",
+      "https://bdasites.in/docs/nadaprabhu-kempegowda-layout/"
+    ],
+    "alertEmail": "",
+    "budgetUsd": 10,
+    "domainName": "",
+    "certificateArn": "",
+    "@aws-cdk/aws-lambda:recognizeLayerVersion": true,
+    "@aws-cdk/core:checkSecretUsage": true,
+    "@aws-cdk/aws-iam:minimizePolicies": true,
+    "@aws-cdk/aws-s3:createDefaultLoggingPolicy": true,
+    "@aws-cdk/aws-cloudfront:defaultSecurityPolicyTLSv1.2_2021": true
+  }
+}

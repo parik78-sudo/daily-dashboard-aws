@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+infra/cdk.out/
+infra/cdk.context.json
+node_modules/
+.env
+.env.*
+secret*.json
+.DS_Store
